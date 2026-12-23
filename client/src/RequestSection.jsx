@@ -396,9 +396,10 @@ export default function RequestSection({ formData, onChange }) {
                             />
                         </div>
                         <div>
-                            <a href="https://bcgov.sharepoint.com/:i:/r/sites/SDPR-SDD-ET20/Shared%20Documents/Images/CISB%20Equipment%20Photos/Surface%20Pro%208%20Anti-Glare%20Screen.png?csf=1&web=1&e=RV8Nrh" target="_blank" rel="noopener noreferrer" style={{ fontSize: '14px', color: '#009bd6', textDecoration: 'underline', cursor: 'pointer' }}>
-                            Surface Pro Anti-Glare Screen
-                            </a><br />
+                            <label style={{ fontSize: '14px'}}>
+                            Surface Pro Privacy Screen
+                            </label>
+                            <br />
                             <input
                             id="surfacepro_screencover"
                             type="number"
@@ -409,22 +410,10 @@ export default function RequestSection({ formData, onChange }) {
                             />
                         </div>
                         <div>
-                            <a href="https://bcgov.sharepoint.com/:i:/r/sites/SDPR-SDD-ET20/Shared%20Documents/Images/CISB%20Equipment%20Photos/Bluetooth%20Mouse.png?csf=1&web=1&e=XxRHr5" target="_blank" rel="noopener noreferrer" style={{ fontSize: '14px', color: '#009bd6', textDecoration: 'underline', cursor: 'pointer' }}>
-                            Bluetooth Mouse
-                            </a><br />
-                            <input
-                            id="cisb_bluetooth_mouse"
-                            type="number"
-                            name="cisb_bluetooth_mouse"
-                            maxLength={256}
-                            value={formData.cisb_bluetooth_mouse}
-                            onChange={onChange}
-                            />
-                        </div>
-                        <div>
-                            <a href="https://bcgov.sharepoint.com/:i:/r/sites/SDPR-SDD-ET20/Shared%20Documents/Images/CISB%20Equipment%20Photos/Tamper%20Resistant%20Backpack.jpg?csf=1&web=1&e=9oVnax" target="_blank" rel="noopener noreferrer" style={{ fontSize: '14px', color: '#009bd6', textDecoration: 'underline', cursor: 'pointer' }}>
+                            <label style={{ fontSize: '14px'}}>
                             Backpack
-                            </a><br />
+                            </label>
+                            <br />
                             <input
                             id="cisb_backpack"
                             type="number"
@@ -461,9 +450,12 @@ export default function RequestSection({ formData, onChange }) {
                             />
                         </div>
                         <div>
-                            <a href="https://bcgov.sharepoint.com/:i:/r/sites/SDPR-SDD-ET20/Shared%20Documents/Images/CISB%20Equipment%20Photos/USB-C%20to%2014-in-1%20Multifunction%20Hub.png?csf=1&web=1&e=sh8nbD" target="_blank" rel="noopener noreferrer" style={{ fontSize: '14px', color: '#009bd6', textDecoration: 'underline', cursor: 'pointer' }}>
-                            USB-C to 14-in-1 Multifunction Hub
-                            </a><br />
+
+                            <label style={{ fontSize: '14px'}}>
+                            Surface Pro USB-C Multifunction Hub
+                            </label>
+                            
+                            <br />
                             <input
                             id="cisb_usbc_multifunction_hub"
                             type="number"
@@ -474,9 +466,12 @@ export default function RequestSection({ formData, onChange }) {
                             />
                         </div>
                         <div>
-                            <a href="https://bcgov.sharepoint.com/:i:/r/sites/SDPR-SDD-ET20/Shared%20Documents/Images/CISB%20Equipment%20Photos/Targus%20Rolling%20Laptop%20Bag.jpg?csf=1&web=1&e=vRbrsX" target="_blank" rel="noopener noreferrer" style={{ fontSize: '14px', color: '#009bd6', textDecoration: 'underline', cursor: 'pointer' }}>
+
+                            <label style={{ fontSize: '14px'}}>
                             Rolling Backpack
-                            </a><br />
+                            </label>
+                            
+                            <br />
                             <input
                             id="cisb_rolling_backpack"
                             type="number"

@@ -43,6 +43,7 @@ const officeOptions = [
   { value: '408 Revelstoke (SBC)', label: '408 Revelstoke (SBC)' },
   { value: '409 Bella Coola (SBC)', label: '409 Bella Coola (SBC)' },
   { value: '411 Cranbrook (SBC)', label: '411 Cranbrook (SBC)' },
+  { value: '412 Sparwood (SBC)', label: '412 Sparwood (SBC)' },
   { value: '413 Golden (SBC)', label: '413 Golden (SBC)' },
   { value: '415 Fernie (SBC)', label: '415 Fernie (SBC)' },
   { value: '420 Grand Forks (SBC)', label: '420 Grand Forks (SBC)' },

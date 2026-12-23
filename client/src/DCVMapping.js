@@ -40,6 +40,7 @@ const DVCMapping = {
   "408 Revelstoke (SBC)":"2178",
   "409 Bella Coola (SBC)":"108",
   "411 Cranbrook (SBC)":"32476",
+  "412 Sparwood (SBC)":"",
   "413 Golden (SBC)":"116931",
   "415 Fernie (SBC)":"40119",
   "420 Grand Forks (SBC)":"28932",

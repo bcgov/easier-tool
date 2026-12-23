@@ -40,7 +40,7 @@ const addressMapping = {
   "408 Revelstoke (SBC)":"104-1123 2nd St, WPO BOX 380, Revelstoke, BC, V0E 2S0",
   "409 Bella Coola (SBC)":"636 Cliff Street, Bella Coola, BC V0T 1C0",
   "411 Cranbrook (SBC)":"100 Cranbrook St. N. Cranbrook, BC, V1C 3P9",
-  "412 Sparwood (SBC)":"Suite 96 - 101 Red Cedar Dr. Sparwood, BC, V0B 2G0",
+  "412 Sparwood (SBC)":"96 Greenwood Mall, Box 1086, Sparwood V0B 2G0",
   "413 Golden (SBC)":"837 Park Dr. Golden, BC, V0A 1H0",
   "415 Fernie (SBC)":"341 2nd Ave, Box 1769, Fernie, BC, V0B 1M0",
   "420 Grand Forks (SBC)":"7290 Second St. Grand Forks, BC, V0H 1H0",
